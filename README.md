@@ -51,9 +51,6 @@ Sin el registro y los datos del sistema, será más difícil encontrar la causa.
 | Procesador | CPU compatible con 64 bits |
 | Memoria RAM | 4 GB como referencia inicial |
 | Almacenamiento | Espacio libre para los archivos del programa |
-| Dependencias | DLL y componentes requeridos por el juego |
-
-Los requisitos son orientativos y pueden variar según el juego y el equipo.
 
 ## Inicio rápido
 
