@@ -1,0 +1,10 @@
+[package]
+name = "infinixwiX"
+version = "0.1.0"
+edition = "2021"
+description = "infinixwiX launcher wrapper for the xyvenqorix engine"
+
+[dependencies]
+eframe = "0.31"
+rfd = "0.15"
+windows-sys = { version = "0.59", features = ["Win32_Storage_FileSystem"] }
