@@ -2,8 +2,10 @@
 <div align="center">
 
 # infinixwiX
-<a href="https://github.com/MR-Rodolfo/infinixwiX/releases/tag/infinixwiX-Beta">Releases</a>
+
 **Aplicación para Windows desarrollada en Rust.**
+
+<a href="https://github.com/MR-Rodolfo/infinixwiX/releases/tag/infinixwiX-Beta">Releases</a>
 
 [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows)](#requisitos)
 [![Rust](https://img.shields.io/badge/Hecho%20con-Rust-orange?logo=rust)](#compilar)
